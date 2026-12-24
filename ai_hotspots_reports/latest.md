@@ -1,25 +1,25 @@
 # AI 热点 Top 10
 
-- 生成时间：2026-12-23 14:46:21 CST
+- 生成时间：2026-12-24 14:55:04 CST
 - 信源：OpenAI、Anthropic、Gemini、Hugging Face、机器之心、量子位、IT之家、follow-builders
 
-## 1. 三个月暂停模型输出至少 41 次：智能体入侵 Hugging Face 后，OpenAI 要求推理研究“先审后做”
+## 1. OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放
 
 - 来源：IT之家 AI
-- 热度分：47
-- 链接：https://www.ithome.com/1/046/025.htm
+- 热度分：55
+- 链接：https://www.ithome.com/1/046/651.htm
 
-## 2. OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录，移动端对话可在桌面端 Office 中接续
+## 2. OpenAI 欲让 ChatGPT Dot 成为安卓手机默认助手，长按电源键即可唤醒
 
 - 来源：IT之家 AI
 - 热度分：46
-- 链接：https://www.ithome.com/1/046/009.htm
+- 链接：https://www.ithome.com/1/046/822.htm
 
-## 3. OpenAI 最强模型 GPT-Ada 展现恐怖学习力：漏弹 12 音被指点几句，20 分钟后 59 音全对
+## 3. OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac
 
 - 来源：IT之家 AI
-- 热度分：41
-- 链接：https://www.ithome.com/1/046/185.htm
+- 热度分：46
+- 链接：https://www.ithome.com/1/046/611.htm
 
 ## 4. OpenAI Voyager 隆重登场 发布 2026年12月21日
 
@@ -27,38 +27,38 @@
 - 热度分：40
 - 链接：https://openai.com/index/voyager/
 
-## 5. 三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕
-
-- 来源：IT之家 AI
-- 热度分：40
-- 链接：https://www.ithome.com/1/046/003.htm
-
-## 6. OpenAI 安全论证方法的最新进展 安全与对齐 2026年12月22日
+## 5. OpenAI 安全论证方法的最新进展 安全与对齐 2026年12月22日
 
 - 来源：OpenAI News
 - 热度分：39
 - 链接：https://openai.com/index/openai-safety-cases-update/
 
-## 7. Joint statement from Anthropic and OpenAI on recent advances in cryptography
+## 6. Joint statement from Anthropic and OpenAI on recent advances in cryptography
 
 - 来源：Anthropic News
 - 热度分：39
 - 链接：https://www.anthropic.com/news/joint-statement-cryptography
 
-## 8. ChatGPT 金融服务版 产品 2026年12月22日
+## 7. ChatGPT 金融服务版 产品 2026年12月22日
 
 - 来源：OpenAI News
 - 热度分：37
 - 链接：https://openai.com/index/chatgpt-financial-services-updates/
 
-## 9. 我们如何构建 ChatGPT 的智能界面 工程 2026年12月18日
-
-- 来源：OpenAI News
-- 热度分：37
-- 链接：https://openai.com/index/how-we-built-intelligent-ui/
-
-## 10. OpenAI 在加拿大开设办事处 公司 2026年12月22日
+## 8. OpenAI 在加拿大开设办事处 公司 2026年12月22日
 
 - 来源：OpenAI News
 - 热度分：35
 - 链接：https://openai.com/index/opening-an-openai-office-in-canada/
+
+## 9. ChatGPT Enterprise （在新窗口中打开）
+
+- 来源：OpenAI News
+- 热度分：34
+- 链接：https://chatgpt.com/business/enterprise/
+
+## 10. DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片 2026-12-17
+
+- 来源：量子位
+- 热度分：34
+- 链接：https://www.qbitai.com/2026/12/517805.html
