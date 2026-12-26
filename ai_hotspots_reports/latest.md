@@ -1,6 +1,6 @@
 # AI 热点 Top 10
 
-- 生成时间：2026-12-25 15:13:58 CST
+- 生成时间：2026-12-26 14:53:22 CST
 - 信源：OpenAI、Anthropic、Gemini、Hugging Face、机器之心、量子位、IT之家、follow-builders
 
 ## 1. OpenAI Voyager 隆重登场 发布 2026年12月21日
@@ -27,38 +27,42 @@
 - 热度分：37
 - 链接：https://openai.com/index/chatgpt-financial-services-updates/
 
-## 5. 三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居
-
-- 来源：IT之家 AI
-- 热度分：37
-- 链接：https://www.ithome.com/1/047/071.htm
-
-## 6. OpenAI 在加拿大开设办事处 公司 2026年12月22日
+## 5. OpenAI 在加拿大开设办事处 公司 2026年12月22日
 
 - 来源：OpenAI News
 - 热度分：35
 - 链接：https://openai.com/index/opening-an-openai-office-in-canada/
 
-## 7. ChatGPT Enterprise （在新窗口中打开）
+## 6. ChatGPT Enterprise （在新窗口中打开）
 
 - 来源：OpenAI News
 - 热度分：34
 - 链接：https://chatgpt.com/business/enterprise/
 
-## 8. Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 2026-12-22
+## 7. Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 2026-12-22
 
 - 来源：量子位
 - 热度分：34
 - 链接：https://www.qbitai.com/2026/12/518477.html
 
-## 9. 细思极恐！AI 惊现诡异操作，ChatGPT 抢着当人，另一群 AI 结婚生娃
+## 8. 推出 GPT-6.2 Cyber 产品 2026年12月21日
 
-- 来源：IT之家 AI
-- 热度分：32
-- 链接：https://www.ithome.com/1/047/187.htm
+- 来源：OpenAI News
+- 热度分：30
+- 链接：https://openai.com/index/introducing-gpt-6-2-cyber/
 
-## 10. OpenAI 更新 AI 研究加速报告，模型能力提升步伐加快
+## 9. 试用 ChatGPT （在新窗口中打开）
 
-- 来源：IT之家 AI
-- 热度分：31
-- 链接：https://www.ithome.com/1/047/226.htm
+- 来源：OpenAI News
+- 热度分：29
+- 链接：https://chatgpt.com/
+
+## 10. ChatGPT （在新窗口中打开）
+
+- 来源：OpenAI News
+- 热度分：29
+- 链接：https://chatgpt.com/
+
+## 抓取异常
+
+- IT之家 AI: HTTPSConnectionPool(host='next.ithome.com', port=443): Read timed out. (read timeout=25)
