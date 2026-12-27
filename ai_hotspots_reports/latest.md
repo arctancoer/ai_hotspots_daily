@@ -1,6 +1,6 @@
 # AI 热点 Top 10
 
-- 生成时间：2026-12-26 14:53:22 CST
+- 生成时间：2026-12-27 14:45:18 CST
 - 信源：OpenAI、Anthropic、Gemini、Hugging Face、机器之心、量子位、IT之家、follow-builders
 
 ## 1. OpenAI Voyager 隆重登场 发布 2026年12月21日
@@ -39,30 +39,30 @@
 - 热度分：34
 - 链接：https://chatgpt.com/business/enterprise/
 
-## 7. Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 2026-12-22
-
-- 来源：量子位
-- 热度分：34
-- 链接：https://www.qbitai.com/2026/12/518477.html
-
-## 8. 推出 GPT-6.2 Cyber 产品 2026年12月21日
+## 7. 推出 GPT-6.2 Cyber 产品 2026年12月21日
 
 - 来源：OpenAI News
 - 热度分：30
 - 链接：https://openai.com/index/introducing-gpt-6-2-cyber/
 
-## 9. 试用 ChatGPT （在新窗口中打开）
+## 8. 试用 ChatGPT （在新窗口中打开）
 
 - 来源：OpenAI News
 - 热度分：29
 - 链接：https://chatgpt.com/
 
-## 10. ChatGPT （在新窗口中打开）
+## 9. ChatGPT （在新窗口中打开）
 
 - 来源：OpenAI News
 - 热度分：29
 - 链接：https://chatgpt.com/
+
+## 10. ChatGPT Business （在新窗口中打开）
+
+- 来源：OpenAI News
+- 热度分：29
+- 链接：https://chatgpt.com/business/
 
 ## 抓取异常
 
-- IT之家 AI: HTTPSConnectionPool(host='next.ithome.com', port=443): Read timed out. (read timeout=25)
+- 量子位: HTTPSConnectionPool(host='www.qbitai.com', port=443): Read timed out. (read timeout=25)
