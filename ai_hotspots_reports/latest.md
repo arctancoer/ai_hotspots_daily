@@ -1,6 +1,6 @@
 # AI 热点 Top 10
 
-- 生成时间：2026-12-30 15:29:41 CST
+- 生成时间：2026-12-31 15:33:58 CST
 - 信源：OpenAI、Anthropic、Gemini、Hugging Face、机器之心、量子位、IT之家、follow-builders
 
 ## 1. OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码
@@ -39,11 +39,11 @@
 - 热度分：36
 - 链接：https://www.qbitai.com/2026/12/519877.html
 
-## 7. Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置
+## 7. OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能
 
 - 来源：IT之家 AI
 - 热度分：36
-- 链接：https://www.ithome.com/1/049/476.htm
+- 链接：https://www.ithome.com/1/050/101.htm
 
 ## 8. OpenAI 在加拿大开设办事处 公司 2026年12月22日
 
